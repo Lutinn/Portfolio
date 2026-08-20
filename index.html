@@ -1,11 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio | Oma Nimi</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>portfolio</h1>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Portfolio</a>
+
+            <div class="nav-links">
+                <a href="#about">Minusta</a>
+                <a href="#projects">Projektit</a>
+                <a href="#contact">Yhteystiedot</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">Hei, olen</p>
+                <h1>Oma Nimi</h1>
+                <p class="hero-text">
+                    Luova tekijä, joka rakentaa selkeitä ja toimivia digitaalisia
+                    ratkaisuja.
+                </p>
+                <a href="#projects" class="button">Katso projektini</a>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container narrow">
+                <p class="eyebrow">Minusta</p>
+                <h2>Rakennan yksinkertaisia ja toimivia ratkaisuja.</h2>
+                <p>
+                    Olen kiinnostunut verkkosivujen suunnittelusta, kehittämisestä
+                    ja visuaalisesta toteutuksesta. Tässä portfoliossa esittelen
+                    muutamia tekemiäni projekteja.
+                </p>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <p class="eyebrow">Projektit</p>
+                <h2>Tekemiäni töitä</h2>
+
+                <div class="projects">
+
+                    <article class="project-card">
+                        <img
+                            src="https://placehold.co/800x500/e8f5ed/176b45?text=Projekti+1"
+                            alt="Projektin 1 esikatselukuva"
+                        >
+
+                        <div class="project-content">
+                            <h3>Projekti 1</h3>
+                            <p>
+                                Lyhyt kuvaus projektista. Kerro tässä, mitä teit,
+                                millä teknologioilla projekti toteutettiin ja mikä
+                                projektissa oli tavoitteena.
+                            </p>
+                            <a href="#" class="project-link">
+                                Katso työ →
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img
+                            src="https://placehold.co/800x500/e8f5ed/176b45?text=Projekti+2"
+                            alt="Projektin 2 esikatselukuva"
+                        >
+
+                        <div class="project-content">
+                            <h3>Projekti 2</h3>
+                            <p>
+                                Toinen esimerkki tekemästäsi projektista.
+                                Kuvaile lyhyesti projektin idea, oma roolisi
+                                sekä lopputulos.
+                            </p>
+                            <a href="#" class="project-link">
+                                Katso työ →
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container narrow">
+                <p class="eyebrow">Yhteystiedot</p>
+                <h2>Ota yhteyttä</h2>
+                <p>
+                    Jos haluat jutella projektista tai tehdä yhteistyötä,
+                    laita viestiä.
+                </p>
+
+                <div class="contact-info">
+                    <a href="mailto:oma.email@example.com">
+                        oma.email@example.com
+                    </a>
+
+                    <a href="tel:+358401234567">
+                        +358 40 123 4567
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Oma Nimi</p>
+        </div>
+    </footer>
+
 </body>
 </html>
